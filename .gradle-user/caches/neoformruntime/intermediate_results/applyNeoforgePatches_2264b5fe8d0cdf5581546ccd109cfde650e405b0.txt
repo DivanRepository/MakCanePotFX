@@ -1,0 +1,23 @@
+{
+  "type": "applyNeoforgePatches",
+  "hashValue": "2264b5fe8d0cdf5581546ccd109cfde650e405b0",
+  "components": {
+    "input": {
+      "value": "04538652ee0bc65919652f0996c28ed65bb20828",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/patch_ac605584731baac63312dc77e170c26bcdf6202e_output.zip"
+    },
+    "external tool classpath[0]": {
+      "value": "io.codechicken:DiffPatch:2.0.0.36:all"
+    },
+    "command line arg": {
+      "value": "{input} C:\\Users\\divan\\.gradle\\caches\\modules-2\\files-2.1\\net.neoforged\\neoforge\\21.1.219\\9283d40a6b6bf5d096461ce98b73edca4cb4ca11\\neoforge-21.1.219-userdev.jar --prefix patches/ --patch --archive ZIP --output {output} --log-level WARN --mode OFFSET --archive-rejects ZIP --reject {outputRejects} --base-path-prefix a/ --modified-path-prefix b/"
+    },
+    "jvm args": {
+      "value": ""
+    },
+    "data[patches]": {
+      "value": "9283d40a6b6bf5d096461ce98b73edca4cb4ca11",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/21.1.219/9283d40a6b6bf5d096461ce98b73edca4cb4ca11/neoforge-21.1.219-userdev.jar"
+    }
+  }
+}

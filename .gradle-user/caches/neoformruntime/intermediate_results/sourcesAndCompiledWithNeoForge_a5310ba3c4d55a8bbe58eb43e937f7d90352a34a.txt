@@ -1,0 +1,18 @@
+{
+  "type": "sourcesAndCompiledWithNeoForge",
+  "hashValue": "a5310ba3c4d55a8bbe58eb43e937f7d90352a34a",
+  "components": {
+    "sources": {
+      "value": "b94843bd51668e998c5065e5ebfb10447a6baaa6",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/sourcesWithNeoForge_84b4df9c804c003012b6f88adbf1a96ff6ddd729_output.zip"
+    },
+    "classes": {
+      "value": "b7668843f13b6160573cc7aacf8d558fe32e7887",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/compiledWithNeoForge_60a77cc8b27ed191b531be3abd99dca430661ef5_output.jar"
+    },
+    "action implementation": {
+      "value": "af5a11e64f209ac5909434ac2617b6af19a02a8d",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform-runtime/2.0.18/af5a11e64f209ac5909434ac2617b6af19a02a8d/neoform-runtime-2.0.18-all.jar"
+    }
+  }
+}

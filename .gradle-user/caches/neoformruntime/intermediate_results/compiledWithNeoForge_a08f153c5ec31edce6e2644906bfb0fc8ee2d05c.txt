@@ -1,0 +1,21 @@
+{
+  "type": "compiledWithNeoForge",
+  "hashValue": "a08f153c5ec31edce6e2644906bfb0fc8ee2d05c",
+  "components": {
+    "input": {
+      "value": "9c7bc4fc18eae8c114c1ee11c81592161eb26440",
+      "annotation": "E:\\AIProjects\\MakCane PotionFX\\.gradle-user\\caches\\neoformruntime\\intermediate_results\\recompile_aae600d12528a045412076026c0603baef47a6e8_output.jar"
+    },
+    "action implementation": {
+      "value": "af5a11e64f209ac5909434ac2617b6af19a02a8d",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform-runtime/2.0.18/af5a11e64f209ac5909434ac2617b6af19a02a8d/neoform-runtime-2.0.18-all.jar"
+    },
+    "injectSource[0].type": {
+      "value": "net.neoforged.neoform.runtime.actions.InjectFromZipFileSource"
+    },
+    "injectSource[0].cache-key": {
+      "value": "d2a558a99f4c28042650c7c528b403c762d2012b",
+      "annotation": " from C:\\Users\\divan\\.gradle\\caches\\modules-2\\files-2.1\\net.neoforged\\neoforge\\21.1.219\\300c6ecf584eab19b4dca5e69cc2ee68d0d21f1f\\neoforge-21.1.219-universal.jar"
+    }
+  }
+}

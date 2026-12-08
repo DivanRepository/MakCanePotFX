@@ -1,0 +1,6 @@
+{
+  "throw": { "sounds": ["potionfx:throw"] },
+  "splash": { "sounds": ["potionfx:splash"] },
+  "cloud": { "sounds": ["potionfx:cloud"] },
+  "apply": { "sounds": ["potionfx:apply"] }
+}

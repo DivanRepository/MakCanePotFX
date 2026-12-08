@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="potionfx"
+version="${mod_version}"
+displayName="PotionFX"
+description="Client-side potion trails, splashes, rolling fog and animated effect auras."
+
+[[dependencies.potionfx]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,21.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.potionfx]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="CLIENT"
+
+[[mixins]]
+config="potionfx.mixins.json"

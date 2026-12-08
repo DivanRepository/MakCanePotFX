@@ -1,0 +1,23 @@
+{
+  "type": "patch",
+  "hashValue": "ac605584731baac63312dc77e170c26bcdf6202e",
+  "components": {
+    "input": {
+      "value": "d6eac0f1f369f707037710696af4628f99fb7407",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/inject_0b82e1d51f756035066c697ad4c3563853e17172_output.jar"
+    },
+    "external tool classpath[0]": {
+      "value": "io.codechicken:DiffPatch:2.0.0.36:all"
+    },
+    "command line arg": {
+      "value": "{input} C:\\Users\\divan\\.gradle\\caches\\modules-2\\files-2.1\\net.neoforged\\neoform\\1.21.1-20240808.144430\\811e2bd86fa2cda2812e5e8e51d718ea8bd6d3f4\\neoform-1.21.1-20240808.144430.zip --prefix patches/joined/ --patch --archive ZIP --output {output} --log-level WARN --mode OFFSET --archive-rejects ZIP --reject {outputRejects} --base-path-prefix a/ --modified-path-prefix b/"
+    },
+    "jvm args": {
+      "value": ""
+    },
+    "data[patches]": {
+      "value": "811e2bd86fa2cda2812e5e8e51d718ea8bd6d3f4",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform/1.21.1-20240808.144430/811e2bd86fa2cda2812e5e8e51d718ea8bd6d3f4/neoform-1.21.1-20240808.144430.zip"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Текстуры PotionFX
+
+[Исходный атлас](texture-atlas.png) создан встроенным ImageGen. Из его четырёх ячеек получены спрайты тумана, искры, шлейфа (32×32) и ауры (64×64). Спрайты лежат в `src/main/resources/assets/potionfx/textures`. Серые текстуры окрашиваются в клиенте и сохраняют прозрачный фон.
+
+```text
+Create one production sprite atlas for PotionFX, a Minecraft-style potion visual overhaul. Square image with true transparent background, strict 2 by 2 quadrant grid, each independent sprite centered inside its quadrant with wide transparent gutter, no gridlines or dividers. TOP LEFT: broad compact curling vapor puff with a heavy base, pixelated scalloped edges, horizontal aspect. TOP RIGHT: branching compact magic spark with a few square specks. BOTTOM LEFT: diagonal elongated potion trail glint with a chunky body. BOTTOM RIGHT: abstract irregular angular scrolling energy arcs suitable for overlaying a character model, centered square. All four sprites are entirely neutral grayscale and white for runtime tinting: bright white cores, limited midtone grays and transparent edges, hard square pixel clusters, deliberately low-resolution pixel-art contours, readable when downsampled to 32 pixels. No color, no backdrop, no scene, no lettering, no cast shadows, no bloom, no perspective mockup. Art direction: bright chunky particles and rolling dense magic fog in a dark block-game environment, depicted here only as the isolated graphics.
+```

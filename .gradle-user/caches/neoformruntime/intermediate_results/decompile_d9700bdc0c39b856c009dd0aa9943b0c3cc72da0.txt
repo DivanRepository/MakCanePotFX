@@ -1,0 +1,35 @@
+{
+  "type": "decompile",
+  "hashValue": "d9700bdc0c39b856c009dd0aa9943b0c3cc72da0",
+  "components": {
+    "input": {
+      "value": "b0135132086e39dc0c2844eeec42e50dce13c9f9",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/rename_b3ad16b07fd240a0887c98d7152657e4d7a6b76f_output.jar"
+    },
+    "versionManifest": {
+      "value": "7ed3706ae54b5b6d62862467d9dcf0c170b8ba14",
+      "annotation": "~/.gradle/caches/neoformruntime/artifacts/minecraft_1.21.1_version_manifest.json"
+    },
+    "external tool classpath[0]": {
+      "value": "org.vineflower:vineflower:1.10.1"
+    },
+    "command line arg": {
+      "value": "--decompile-inner --remove-bridge --decompile-generics --ascii-strings --remove-synthetic --include-classpath --variable-renaming\u003djad --ignore-invalid-bytecode --bytecode-source-mapping --dump-code-lines --indent-string\u003d     --log-level\u003dTRACE -cfg {listLibrariesOutput} {input} {output}"
+    },
+    "jvm args": {
+      "value": "-Xmx4G"
+    },
+    "additional listLibraries classpath[000]": {
+      "value": "com.google.code.findbugs:jsr305:3.0.2"
+    },
+    "additional listLibraries classpath[001]": {
+      "value": "ca.weblite:java-objc-bridge:1.1"
+    },
+    "additional listLibraries classpath[002]": {
+      "value": "net.neoforged:mergetool:2.0.3:api"
+    },
+    "additional listLibraries classpath[003]": {
+      "value": "org.jetbrains:annotations:24.1.0"
+    }
+  }
+}

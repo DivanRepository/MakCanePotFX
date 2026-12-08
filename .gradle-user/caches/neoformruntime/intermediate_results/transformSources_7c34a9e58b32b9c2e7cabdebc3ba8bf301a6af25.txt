@@ -1,0 +1,42 @@
+{
+  "type": "transformSources",
+  "hashValue": "7c34a9e58b32b9c2e7cabdebc3ba8bf301a6af25",
+  "components": {
+    "input": {
+      "value": "a5fd52ea64e5388fff6ad4bb8abef9d7c888cfd1",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/applyNeoforgePatches_2264b5fe8d0cdf5581546ccd109cfde650e405b0_output.zip"
+    },
+    "versionManifest": {
+      "value": "7ed3706ae54b5b6d62862467d9dcf0c170b8ba14",
+      "annotation": "~/.gradle/caches/neoformruntime/artifacts/minecraft_1.21.1_version_manifest.json"
+    },
+    "external tool classpath[0]": {
+      "value": "net.neoforged.jst:jst-cli-bundle:2.0.6"
+    },
+    "command line arg": {
+      "value": ""
+    },
+    "jvm args": {
+      "value": ""
+    },
+    "access transformers data ids[0]": {
+      "value": "neoForgeAccessTransformers"
+    },
+    "additional access transformers[0]": {
+      "value": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "annotation": "E:\\mobgun\\mob-cannon\\src\\main\\resources\\META-INF\\accesstransformer.cfg"
+    },
+    "additional listLibraries classpath[000]": {
+      "value": "com.google.code.findbugs:jsr305:3.0.2"
+    },
+    "additional listLibraries classpath[001]": {
+      "value": "ca.weblite:java-objc-bridge:1.1"
+    },
+    "additional listLibraries classpath[002]": {
+      "value": "net.neoforged:mergetool:2.0.3:api"
+    },
+    "additional listLibraries classpath[003]": {
+      "value": "org.jetbrains:annotations:24.1.0"
+    }
+  }
+}

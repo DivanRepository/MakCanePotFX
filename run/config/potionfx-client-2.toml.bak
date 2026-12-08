@@ -1,0 +1,49 @@
+[effects]
+	#0 = densest fog. 100 = invisible fog. Sparks and sounds have separate controls.
+	# Default: 22
+	# Range: 0 ~ 100
+	fogTransparencyPercent = 0
+	#Strength of the emissive rendering. 0 uses world lighting.
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	glowBrightness = 1.0
+	projectileTrail = true
+	splash = true
+	lingeringFog = true
+	aura = true
+	motionTrail = true
+	#Subtle sparks at the edges of the screen while affected in first person.
+	firstPersonSparks = true
+	glow = true
+	#Replace the vanilla particles when a PotionFX splash or fog is visible.
+	replaceVanillaParticles = true
+
+[targets]
+	self = true
+	otherPlayers = true
+	mobs = true
+
+[performance]
+	#Particle count multiplier. Fog transparency is controlled separately.
+	# Default: 1.0
+	# Range: 0.25 ~ 2.0
+	particleDensity = 1.0
+	#Particle emission per block traveled by an affected entity.
+	# Default: 2.4
+	# Range: 0.25 ~ 8.0
+	motionParticlesPerBlock = 2.4
+	# Default: 40
+	# Range: 12 ~ 96
+	distance = 40
+	# Default: 900
+	# Range: 120 ~ 3000
+	maxParticles = 900
+	# Default: 36
+	# Range: 4 ~ 128
+	maxTargets = 36
+
+[sound]
+	enabled = true
+	# Default: 0.75
+	# Range: 0.0 ~ 2.0
+	volume = 0.75

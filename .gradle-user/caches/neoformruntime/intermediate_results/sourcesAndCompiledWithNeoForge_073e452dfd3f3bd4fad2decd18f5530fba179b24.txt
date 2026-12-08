@@ -1,0 +1,18 @@
+{
+  "type": "sourcesAndCompiledWithNeoForge",
+  "hashValue": "073e452dfd3f3bd4fad2decd18f5530fba179b24",
+  "components": {
+    "sources": {
+      "value": "7534e12016a9d5ffc55f71423a8d1dd0f2f0f884",
+      "annotation": "E:\\AIProjects\\MakCane PotionFX\\.gradle-user\\caches\\neoformruntime\\intermediate_results\\sourcesWithNeoForge_c3cf7f14967373a2662eadb99a352bb932cde265_output.zip"
+    },
+    "classes": {
+      "value": "56e3b749045137126f6840c347224c0b844aede9",
+      "annotation": "E:\\AIProjects\\MakCane PotionFX\\.gradle-user\\caches\\neoformruntime\\intermediate_results\\compiledWithNeoForge_a08f153c5ec31edce6e2644906bfb0fc8ee2d05c_output.jar"
+    },
+    "action implementation": {
+      "value": "af5a11e64f209ac5909434ac2617b6af19a02a8d",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform-runtime/2.0.18/af5a11e64f209ac5909434ac2617b6af19a02a8d/neoform-runtime-2.0.18-all.jar"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+[effects]
+	#0 = opaque fog, including the view from inside. 100 = invisible fog.
+	# Default: 22
+	# Range: 0 ~ 100
+	fogTransparencyPercent = 0
+	#Strength of the emissive rendering. 0 uses world lighting.
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	glowBrightness = 1.0
+	projectileTrail = true
+	splash = true
+	lingeringFog = true
+	aura = true
+	motionTrail = true
+	glow = true
+	#Replace potion splash particles, cloud dots and status swirls with PotionFX effects.
+	replaceVanillaParticles = true
+	#Show a ring of runes at the active cloud radius, independently of fog.
+	cloudBoundary = true
+	#Show a colored vignette while affected in first person.
+	firstPersonVignette = true
+
+[targets]
+	self = true
+	otherPlayers = true
+	mobs = true
+
+[performance]
+	#Particle count multiplier. Fog transparency is controlled separately.
+	# Default: 1.0
+	# Range: 0.25 ~ 2.0
+	particleDensity = 1.0
+	#Motion trail density per block traveled by an affected entity.
+	# Default: 2.4
+	# Range: 0.25 ~ 8.0
+	motionParticlesPerBlock = 2.4
+	# Default: 40
+	# Range: 12 ~ 96
+	distance = 40
+	# Default: 900
+	# Range: 120 ~ 3000
+	maxParticles = 900
+	# Default: 36
+	# Range: 4 ~ 128
+	maxTargets = 36
+
+[sound]
+	enabled = true
+	# Default: 0.75
+	# Range: 0.0 ~ 2.0
+	volume = 0.75

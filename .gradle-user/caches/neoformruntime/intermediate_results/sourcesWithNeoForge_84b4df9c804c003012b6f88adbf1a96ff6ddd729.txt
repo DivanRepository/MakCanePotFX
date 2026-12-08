@@ -1,0 +1,21 @@
+{
+  "type": "sourcesWithNeoForge",
+  "hashValue": "84b4df9c804c003012b6f88adbf1a96ff6ddd729",
+  "components": {
+    "input": {
+      "value": "40e5d0e211517a6d645782ae7faa0277975fc705",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/transformSources_7c34a9e58b32b9c2e7cabdebc3ba8bf301a6af25_output.zip"
+    },
+    "action implementation": {
+      "value": "af5a11e64f209ac5909434ac2617b6af19a02a8d",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform-runtime/2.0.18/af5a11e64f209ac5909434ac2617b6af19a02a8d/neoform-runtime-2.0.18-all.jar"
+    },
+    "injectSource[0].type": {
+      "value": "net.neoforged.neoform.runtime.actions.InjectFromZipFileSource"
+    },
+    "injectSource[0].cache-key": {
+      "value": "35dddf8f2675a6ececaa967a51c0276cd38bf0de",
+      "annotation": " from C:\\Users\\divan\\.gradle\\caches\\modules-2\\files-2.1\\net.neoforged\\neoforge\\21.1.219\\eefeb66da85d5ced69c1d0bc86b8140ddff77c1\\neoforge-21.1.219-sources.jar"
+    }
+  }
+}

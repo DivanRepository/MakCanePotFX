@@ -1,0 +1,49 @@
+{
+  "type": "transformSources",
+  "hashValue": "6316cd452de4b695b3c12d6adaeb7edb6f6f555f",
+  "components": {
+    "input": {
+      "value": "a5fd52ea64e5388fff6ad4bb8abef9d7c888cfd1",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/applyNeoforgePatches_2264b5fe8d0cdf5581546ccd109cfde650e405b0_output.zip"
+    },
+    "versionManifest": {
+      "value": "7ed3706ae54b5b6d62862467d9dcf0c170b8ba14",
+      "annotation": "~/.gradle/caches/neoformruntime/artifacts/minecraft_1.21.1_version_manifest.json"
+    },
+    "external tool classpath[0]": {
+      "value": "net.neoforged.jst:jst-cli-bundle:2.0.6"
+    },
+    "command line arg": {
+      "value": ""
+    },
+    "jvm args": {
+      "value": ""
+    },
+    "access transformers data ids[0]": {
+      "value": "neoForgeAccessTransformers"
+    },
+    "additional access transformers[0]": {
+      "value": "e20e4d13b60fea3bd7cf375c59606befc9d475d4",
+      "annotation": "E:\\mobgun\\Create-mc1.21.1-dev\\Create-mc1.21.1-dev\\src\\main\\resources\\META-INF\\accesstransformer.cfg"
+    },
+    "parchment data": {
+      "value": "2a561d23e368c371b4c578caa21ae0cf9c597392",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/org.parchmentmc.data/parchment-1.21.1/2024.11.17/2a561d23e368c371b4c578caa21ae0cf9c597392/parchment-1.21.1-2024.11.17.zip"
+    },
+    "additional arguments[0]": {
+      "value": "--parchment-conflict-prefix\u003dp_"
+    },
+    "additional listLibraries classpath[000]": {
+      "value": "com.google.code.findbugs:jsr305:3.0.2"
+    },
+    "additional listLibraries classpath[001]": {
+      "value": "ca.weblite:java-objc-bridge:1.1"
+    },
+    "additional listLibraries classpath[002]": {
+      "value": "net.neoforged:mergetool:2.0.3:api"
+    },
+    "additional listLibraries classpath[003]": {
+      "value": "org.jetbrains:annotations:24.1.0"
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "type": "recompile",
+  "hashValue": "bdbd4441aa73fcbb12dce11cf8f8c103dba93f7b",
+  "components": {
+    "sources": {
+      "value": "d1817bc3f2af6d5b2c3e951607810126a29c294a",
+      "annotation": "~/.gradle/caches/neoformruntime/intermediate_results/transformSources_6316cd452de4b695b3c12d6adaeb7edb6f6f555f_output.zip"
+    },
+    "versionManifest": {
+      "value": "7ed3706ae54b5b6d62862467d9dcf0c170b8ba14",
+      "annotation": "~/.gradle/caches/neoformruntime/artifacts/minecraft_1.21.1_version_manifest.json"
+    },
+    "action implementation": {
+      "value": "af5a11e64f209ac5909434ac2617b6af19a02a8d",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoform-runtime/2.0.18/af5a11e64f209ac5909434ac2617b6af19a02a8d/neoform-runtime-2.0.18-all.jar"
+    },
+    "additional compile classpath[000]": {
+      "value": "ca.weblite:java-objc-bridge:1.1"
+    },
+    "additional compile classpath[001]": {
+      "value": "org.jetbrains:annotations:24.1.0"
+    },
+    "additional compile classpath[002]": {
+      "value": "net.neoforged.fancymodloader:earlydisplay:4.0.42"
+    },
+    "additional compile classpath[003]": {
+      "value": "net.neoforged.fancymodloader:loader:4.0.42"
+    },
+    "additional compile classpath[004]": {
+      "value": "net.neoforged.accesstransformers:at-modlauncher:10.0.1"
+    },
+    "additional compile classpath[005]": {
+      "value": "net.neoforged:accesstransformers:10.0.1"
+    },
+    "additional compile classpath[006]": {
+      "value": "net.neoforged:bus:8.0.5"
+    },
+    "additional compile classpath[007]": {
+      "value": "net.neoforged:coremods:7.0.3"
+    },
+    "additional compile classpath[008]": {
+      "value": "cpw.mods:modlauncher:11.0.5"
+    },
+    "additional compile classpath[009]": {
+      "value": "net.neoforged:mergetool:2.0.0:api"
+    },
+    "additional compile classpath[010]": {
+      "value": "com.electronwill.night-config:toml:3.8.3"
+    },
+    "additional compile classpath[011]": {
+      "value": "com.electronwill.night-config:core:3.8.3"
+    },
+    "additional compile classpath[012]": {
+      "value": "net.neoforged:JarJarSelector:0.4.1"
+    },
+    "additional compile classpath[013]": {
+      "value": "net.neoforged:JarJarMetadata:0.4.1"
+    },
+    "additional compile classpath[014]": {
+      "value": "org.apache.maven:maven-artifact:3.8.5"
+    },
+    "additional compile classpath[015]": {
+      "value": "net.jodah:typetools:0.6.3"
+    },
+    "additional compile classpath[016]": {
+      "value": "net.minecrell:terminalconsoleappender:1.3.0"
+    },
+    "additional compile classpath[017]": {
+      "value": "net.fabricmc:sponge-mixin:0.15.2+mixin.0.8.7"
+    },
+    "additional compile classpath[018]": {
+      "value": "org.openjdk.nashorn:nashorn-core:15.4"
+    },
+    "additional compile classpath[019]": {
+      "value": "org.apache.commons:commons-lang3:3.14.0"
+    },
+    "additional compile classpath[020]": {
+      "value": "cpw.mods:bootstraplauncher:2.0.2"
+    },
+    "additional compile classpath[021]": {
+      "value": "cpw.mods:securejarhandler:3.0.8"
+    },
+    "additional compile classpath[022]": {
+      "value": "org.ow2.asm:asm-commons:9.8"
+    },
+    "additional compile classpath[023]": {
+      "value": "org.ow2.asm:asm-util:9.8"
+    },
+    "additional compile classpath[024]": {
+      "value": "org.ow2.asm:asm-analysis:9.8"
+    },
+    "additional compile classpath[025]": {
+      "value": "org.ow2.asm:asm-tree:9.8"
+    },
+    "additional compile classpath[026]": {
+      "value": "org.ow2.asm:asm:9.8"
+    },
+    "additional compile classpath[027]": {
+      "value": "net.neoforged:JarJarFileSystems:0.4.1"
+    },
+    "additional compile classpath[028]": {
+      "value": "io.github.llamalad7:mixinextras-neoforge:0.5.0"
+    },
+    "additional compile classpath[029]": {
+      "value": "net.sf.jopt-simple:jopt-simple:5.0.4"
+    },
+    "additional compile classpath[030]": {
+      "value": "org.slf4j:slf4j-api:2.0.9"
+    },
+    "additional compile classpath[031]": {
+      "value": "org.antlr:antlr4-runtime:4.13.1"
+    },
+    "additional compile classpath[032]": {
+      "value": "com.mojang:logging:1.2.7"
+    },
+    "additional compile classpath[033]": {
+      "value": "org.apache.logging.log4j:log4j-slf4j2-impl:2.22.1"
+    },
+    "additional compile classpath[034]": {
+      "value": "org.apache.logging.log4j:log4j-core:2.22.1"
+    },
+    "additional compile classpath[035]": {
+      "value": "org.apache.logging.log4j:log4j-api:2.22.1"
+    },
+    "additional compile classpath[036]": {
+      "value": "org.jline:jline-reader:3.20.0"
+    },
+    "additional compile classpath[037]": {
+      "value": "org.jline:jline-terminal:3.20.0"
+    },
+    "additional compile classpath[038]": {
+      "value": "commons-io:commons-io:2.15.1"
+    },
+    "additional compile classpath[039]": {
+      "value": "net.minecraftforge:srgutils:0.4.15"
+    },
+    "additional compile classpath[040]": {
+      "value": "com.google.guava:guava:32.1.2-jre"
+    },
+    "additional compile classpath[041]": {
+      "value": "com.google.guava:failureaccess:1.0.1"
+    },
+    "additional compile classpath[042]": {
+      "value": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava"
+    },
+    "additional compile classpath[043]": {
+      "value": "com.google.code.findbugs:jsr305:3.0.2"
+    },
+    "additional compile classpath[044]": {
+      "value": "org.checkerframework:checker-qual:3.33.0"
+    },
+    "additional compile classpath[045]": {
+      "value": "com.google.errorprone:error_prone_annotations:2.18.0"
+    },
+    "additional compile classpath[046]": {
+      "value": "com.google.j2objc:j2objc-annotations:2.8"
+    },
+    "additional compile classpath[047]": {
+      "value": "com.google.code.gson:gson:2.10.1"
+    },
+    "additional compile classpath[048]": {
+      "value": "org.codehaus.plexus:plexus-utils:3.3.0"
+    },
+    "additional compile classpath[049]": {
+      "value": "com.machinezoo.noexception:noexception:1.7.1"
+    },
+    "additional compile classpath[050]": {
+      "value": "300c6ecf584eab19b4dca5e69cc2ee68d0d21f1f",
+      "annotation": "~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/21.1.219/300c6ecf584eab19b4dca5e69cc2ee68d0d21f1f/neoforge-21.1.219-universal.jar"
+    },
+    "target java version": {
+      "value": "21"
+    },
+    "compiler type": {
+      "value": "javac"
+    },
+    "compiler options[0]": {
+      "value": "--release"
+    },
+    "compiler options[1]": {
+      "value": "21"
+    },
+    "compiler options[2]": {
+      "value": "-proc:none"
+    },
+    "compiler options[3]": {
+      "value": "-nowarn"
+    },
+    "compiler options[4]": {
+      "value": "-g"
+    },
+    "compiler options[5]": {
+      "value": "-XDuseUnsharedTable\u003dtrue"
+    },
+    "compiler options[6]": {
+      "value": "-implicit:none"
+    }
+  }
+}
